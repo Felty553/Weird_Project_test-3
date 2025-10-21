@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codebreakers Math Academy</title>
+  <style>
+    body {
+      font-family: 'Trebuchet MS', sans-serif;
+      margin: 0;
+      background: linear-gradient(to bottom right, #001f3f, #004080);
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: #002952;
+      color: #ffd700;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.8em;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #003366;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 25px;
+      display: inline-block;
+      transition: background 0.3s, box-shadow 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: #004080;
+      box-shadow: 0 0 10px #ffd700;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    section img {
+      width: 80%;
+      max-width: 700px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.2);
+      margin: 20px 0;
+    }
+
+    .btn {
+      background: #ffd700;
+      color: #002952;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s, transform 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover {
+      background: #ffcc33;
+      transform: scale(1.05);
+    }
+
+    .card {
+      background: rgba(0, 0, 40, 0.5);
+      border-radius: 10px;
+      padding: 20px;
+      max-width: 600px;
+      margin: 20px auto;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+      text-align: left;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 4px;
+      margin-top: 4px;
+      font-size: 1rem;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    .muted {
+      color: #ccc;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      background: #002244;
+      padding: 15px;
+      text-align: center;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="A_website_homepage_screenshot_for_Codebreakers_Ma.png" alt="Codebreakers Math Academy Logo" style="height:100px;"><br>
+    Codebreakers Math Academy
+  </header>
+
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#how">How It Works</a>
+    <a href="#join">Join</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to Codebreakers Math Academy</h2>
+    <p>We’re an affordable, fun, and engaging way to learn <strong>math and history</strong>. Our lessons combine the logic of mathematics with the creativity and lessons of history — helping students think like real problem-solvers.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Bletchley_Park_Mansion.jpg/800px-Bletchley_Park_Mansion.jpg" alt="Bletchley Park Mansion">
+    <br>
+    <a href="#courses" class="btn">Explore Our Courses</a>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Inspired by the brilliant minds of Bletchley Park, we teach students how to decode the world through numbers and stories. Our mission is to make learning <em>affordable and accessible</em> for everyone — no matter your background or level.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Bletchley_Park_-_Hut_8.jpg/800px-Bletchley_Park_-_Hut_8.jpg" alt="Bletchley Park Hut 8">
+  </section>
+
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <p>Our programs combine math problem-solving with historical context, making lessons exciting and memorable. Learn how real-world events shaped the logic we use today — from ancient engineers to WWII codebreakers.</p>
+    <ul style="list-style:none; padding:0;">
+      <li>🧮 <strong>Mathematics Fundamentals</strong> – Build strong foundations in algebra and geometry</li>
+      <li>📜 <strong>History Explorers</strong> – Dive into key eras from Ancient Egypt to World War II</li>
+      <li>🧩 <strong>Logic & Code</strong> – Develop puzzle-solving and encryption skills</li>
+    </ul>
+    <br>
+    <a href="#how" class="btn">See How It Works</a>
+  </section>
+
+  <section id="how">
+    <div class="card">
+      <h3 style="margin:0;">How It Works</h3>
+      <ol class="muted">
+        <li>🕵️‍♂️ <strong>Assessment:</strong> A quick “mission” to find the student’s level.</li>
+        <li>📘 <strong>Weekly Practice:</strong> Mission packets + short group sessions for collaboration.</li>
+        <li>🏆 <strong>Progress Tracking:</strong> Earn stickers, levels, and printable certificates!</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="card">
+      <h2 style="margin-top:0;">Join Codebreakers</h2>
+      <p class="muted">Sign up for a free intro mission or enroll in weekly missions.</p>
+      <form id="joinForm" onsubmit="handleForm(event)">
+        <div class="row">
+          <label class="muted">Parent / Guardian Name</label>
+          <input type="text" id="parent" required placeholder="e.g. Maria Gomez" />
+        </div>
+        <div class="row">
+          <label class="muted">Student Name & Age</label>
+          <input type="text" id="student" required placeholder="e.g. Leo, 12" />
+        </div>
+        <div class="row">
+          <label class="muted">Program Interested In</label>
+          <select id="program">
+            <option value="core">Core Missions (weekly)</option>
+            <option value="pack">History Mission Pack (download)</option>
+            <option value="workshop">Workshop</option>
+          </select>
+        </div>
+        <div class="row">
+          <label class="muted">Email</label>
+          <input type="email" id="email" required placeholder="parent@email.com" />
+        </div>
+        <div class="row">
+          <label class="muted">Notes (availability, goals)</label>
+          <textarea id="notes" placeholder="Best days/times, goals..."></textarea>
+        </div>
+        <div style="display:flex;gap:12px;align-items:center">
+          <button class="btn" type="submit">Request Free Intro</button>
+          <div class="muted" id="formMsg" style="font-size:0.9rem"></div>
+        </div>
+      </form>
+    </div>
+
+    <div style="margin-top:14px" class="card">
+      <h3 style="margin:0;">Contact & Payment</h3>
+      <p class="muted">Email: <span style="color:#ffd700;">hello@codebreakersacademy.ca</span></p>
+      <p class="muted">Payments accepted: e-transfer, cash. (No payments on demo site.)</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Interested in joining or learning more? Reach out and become part of the Codebreakers Academy family.</p>
+    <p>📧 Email: <a href="mailto:info@codebreakersacademy.ca" style="color:#ffd700;">info@codebreakersacademy.ca</a></p>
+    <p>📍 Richmond, BC, Canada</p>
+  </section>
+
+  <footer>
+    © 2025 Codebreakers Math Academy — History-driven math missions • Built for demo
+  </footer>
+
+  <script>
+    // Highlight active section in nav bar
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('nav a');
+
+    window.addEventListener('scroll', () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 100;
+        if (scrollY >= sectionTop) {
+          current = section.getAttribute('id');
+        }
+      });
+      navLinks.forEach(a => {
+        a.classList.remove('active');
+        if (a.getAttribute('href') === '#' + current) {
+          a.classList.add('active');
+        }
+      });
+    });
+
+    // Form handler
+    function handleForm(e) {
+      e.preventDefault();
+      const email = document.getElementById('email').value;
+      const msg = document.getElementById('formMsg');
+      msg.textContent = '✅ Thanks — request received! We will email ' + email + ' with next steps.';
+      setTimeout(() => { msg.textContent = ''; }, 6000);
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
